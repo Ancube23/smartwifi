@@ -10,12 +10,13 @@ import {
   SidebarMenuItem,
   SidebarMenuButton,
 } from '@/components/ui/sidebar';
-import { Wifi, LayoutDashboard, Router, ShieldCheck, Settings } from 'lucide-react';
+import { Wifi, LayoutDashboard, Router, ShieldCheck, Settings, Camera } from 'lucide-react';
 import { UserNav } from './user-nav';
 
 const menuItems = [
   { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/devices', label: 'Devices', icon: Router },
+  { href: '/scan', label: 'Room Scan', icon: Camera },
   { href: '/security', label: 'Security', icon: ShieldCheck },
   { href: '/settings', label: 'Settings', icon: Settings },
 ];
